@@ -2,7 +2,7 @@
 title: Research Books
 description: 
 published: true
-date: 2026-11-19T16:37:12.130Z
+date: 2026-12-29T01:24:18.520Z
 tags: 
 editor: markdown
 dateCreated: 2025-05-04T14:53:15.605Z
@@ -52,11 +52,6 @@ dateCreated: 2025-05-04T14:53:15.605Z
     <span class="icon">🐙</span>
     <span class="label">Github</span>
     <span class="description">Access this oppo database via github</span>
-  </a>
-<a href="https://take.town/research-books/" class="home-flex-child-compact">
-    <span class="icon">📄</span>
-    <span class="label">Word Docs</span>
-    <span class="description">Old school: download this oppo as .docx</span>
   </a>
   <a href="/agent" class="home-flex-child-compact">
     <span class="icon">🤖🔍</span>
