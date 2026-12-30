@@ -2,7 +2,7 @@
 title: Rob Bresnahan
 description: 
 published: true
-date: 2026-08-07T20:00:53.202Z
+date: 2026-12-30T18:27:38.800Z
 tags: 
 editor: markdown
 dateCreated: 2025-05-30T11:34:16.924Z
@@ -25,7 +25,7 @@ Rob Bresnahan sold a blue-collar brand but governs like just another rich guy wh
 
 ### Bresnahan Sided with Big Pharma Over Pennsylvanians
 
--   Bresnahan [opposed](https://keystonenewsroom.com/2024/08/26/rob-bresnahan-drug-costs/) the Inflation Reduction Act, which lowered prescription drug costs and capped the cost of insulin at $35/hour for seniors. More than [450,000 Pennsylvanians](https://www.hhs.gov/sites/default/files/ira-rx-prices-pennsylvania.pdf) took prescription drugs that had been selected for price negotiation under the law’s provisions.
+-   Bresnahan [opposed](https://keystonenewsroom.com/2024/08/26/rob-bresnahan-drug-costs/) the Inflation Reduction Act, which lowered prescription drug costs and capped the cost of insulin at $35/month for seniors. More than [450,000 Pennsylvanians](https://www.hhs.gov/sites/default/files/ira-rx-prices-pennsylvania.pdf) took prescription drugs that had been selected for price negotiation under the law’s provisions.
 
 **Message:** Bresnahan sided with big pharma over cheaper prescription drugs for NEPA seniors. 
 

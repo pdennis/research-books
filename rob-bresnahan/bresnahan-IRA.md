@@ -2,7 +2,7 @@
 title: Rob Bresnahan Sided With Big Pharma
 description: 
 published: true
-date: 2025-12-08T22:57:33.605Z
+date: 2026-12-30T18:27:35.793Z
 tags: 
 editor: markdown
 dateCreated: 2025-12-02T22:37:30.815Z
@@ -10,7 +10,7 @@ dateCreated: 2025-12-02T22:37:30.815Z
 
 ## Overview
 
-Bresnahan [opposed](https://keystonenewsroom.com/2024/08/26/rob-bresnahan-drug-costs/) the Inflation Reduction Act, which lowered prescription drug costs and capped the cost of insulin at $35/hour for seniors. More than [450,000 Pennsylvanians](https://www.hhs.gov/sites/default/files/ira-rx-prices-pennsylvania.pdf) took prescription drugs that had been selected for price negotiation under the law’s provisions.
+Bresnahan [opposed](https://keystonenewsroom.com/2024/08/26/rob-bresnahan-drug-costs/) the Inflation Reduction Act, which lowered prescription drug costs and capped the cost of insulin at $35/month for seniors. More than [450,000 Pennsylvanians](https://www.hhs.gov/sites/default/files/ira-rx-prices-pennsylvania.pdf) took prescription drugs that had been selected for price negotiation under the law’s provisions.
 
 ## Bresnahan Opposed The Inflation Reduction Act (IRA) Even Though It Lowered Prescription Drug Costs For Pennsylvania Seniors
 

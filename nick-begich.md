@@ -2,7 +2,7 @@
 title: Nick Begich
 description: 
 published: true
-date: 2026-09-22T16:36:51.144Z
+date: 2026-12-30T18:27:51.777Z
 tags: 
 editor: markdown
 dateCreated: 2025-05-04T15:05:38.283Z
@@ -70,7 +70,7 @@ Nick Begich actively fought to make life harder for Alaskans. He “enthusiastic
 
 ### when campaigning, begich promised to Stand Up To Trawling, but has yet to deliver
 
--   In 2024 Begich [committed](https://www.facebook.com/share/p/1SxfHx6oH8/) to letting his fishing policy be decided by the [Stop Alaskan Trawler Bycatch Group](https://www.facebook.com/groups/181111123119023/about) that was focused on the destructive [commercial fishing](https://northpacificyachts.com/blog/trawler/why-is-it-called-a-trawler/) practice known as [trawling](https://salmonstate.org/bycatch) and finding a solution to [bycatch](https://www.ifaw.org/journal/bycatch). Since 2022, Begich has [taken](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=groundfish)[$4,500](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=todd+loomis)[from](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=Arne+Fuglvog)[trawl](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=Kristian+Uri)[interests](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=Matt+Tinning) and in 2025 5,000 Alaskans [signed](https://www.nationalfisherman.com/thousands-of-alaskans-urge-begich-to-ban-bottom-trawling) a [reminding Begich of his promise](https://www.nationalfisherman.com/thousands-of-alaskans-urge-begich-to-ban-bottom-trawling) and urging him to ban bottom trawling. He has yet to do so.
+-   In 2024 Begich [committed](https://www.facebook.com/share/p/1SxfHx6oH8/) to letting his fishing policy be decided by the [Stop Alaskan Trawler Bycatch Group](https://www.facebook.com/groups/181111123119023/about) that was focused on the destructive [commercial fishing](https://northpacificyachts.com/blog/trawler/why-is-it-called-a-trawler/) practice known as [trawling](https://salmonstate.org/bycatch) and finding a solution to [bycatch](https://www.ifaw.org/journal/bycatch). Since 2022, Begich has [taken](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=groundfish)[$4,500](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=todd+loomis)[from](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=Arne+Fuglvog)[trawl](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=Kristian+Uri)[interests](https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00792341&contributor_name=Matt+Tinning) and in 2025 5,000 Alaskans [signed](https://www.nationalfisherman.com/thousands-of-alaskans-urge-begich-to-ban-bottom-trawling) a letter [reminding Begich of his promise](https://www.nationalfisherman.com/thousands-of-alaskans-urge-begich-to-ban-bottom-trawling) and urging him to ban bottom trawling. He has yet to do so.
 
 **Message:** Begich promised to put fishing families first but has failed to uphold his promises.
 

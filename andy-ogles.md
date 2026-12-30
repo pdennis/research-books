@@ -2,7 +2,7 @@
 title: Andy Ogles (TN-05)
 description: 
 published: true
-date: 2026-07-31T21:14:39.099Z
+date: 2026-12-30T18:27:58.392Z
 tags: 
 editor: markdown
 dateCreated: 2025-05-04T18:36:23.509Z
@@ -34,7 +34,7 @@ Andy Ogles is just another corrupt politician who doesn’t think the rules appl
 
 **Message**: Ogles led the charge to repeal the law that lowers prescription drug costs for seniors, actively supported an effort that affected services seniors rely on, and belonged to a group who proposals would negatively impact Medicare and Social Security.
 
-### Ogles Voted To Cut Food Assistance Tennesseans Relied On To Afford Groceries, While Supporting Tarrifs That Raised Prices On Tennesseans
+### Ogles Voted To Cut Food Assistance Tennesseans Relied On To Afford Groceries, While Supporting Tariffs That Raised Prices On Tennesseans
 
 - Ogles [voted](http://clerk.house.gov/evs/2025/roll190.xml) for a bill that made the [largest SNAP cut in history](https://www.cbpp.org/research/food-assistance/by-the-numbers-senate-republican-leaderships-reconciliation-bill-takes). [More than 14,000 Tennesseans](https://www.fns.usda.gov/data-research/data-visualization/snap-community-characteristics-congressional-district-dashboard) in the fifth congressional district relied on SNAP to afford groceries. 
 

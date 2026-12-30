@@ -2,7 +2,7 @@
 title: Mike Lawler
 description: 
 published: true
-date: 2026-09-18T16:25:28.308Z
+date: 2026-12-30T18:27:55.082Z
 tags: 
 editor: markdown
 dateCreated: 2025-06-03T16:30:11.819Z
@@ -43,7 +43,7 @@ Mike Lawler sells a moderate brand, but he is a far-right [*gaslighter*](https:/
 
 -   Lawler repeatedly made it “very clear” to New Yorkers that he would not cut Medicare. Then, he [voted](http://clerk.house.gov/evs/2025/roll145.xml) for a bill that the Congressional Budget Office estimated would result in [nearly $500 billion](https://www.washingtonpost.com/business/2025/05/21/medicare-cuts-big-beautiful-bill-republicans-house/) in cuts to Medicare, absent future congressional action.
 
-**Message:** Lawler broke his promised to protect Medicare from cuts all to give tax breaks to billionaires.
+**Message:** Lawler broke his promise to protect Medicare from cuts all to give tax breaks to billionaires.
 
 ### Lawler Promised he would protect food assistance, then voted to cut it
 

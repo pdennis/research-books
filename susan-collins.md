@@ -2,7 +2,7 @@
 title: Susan Collins
 description: 
 published: true
-date: 2026-09-22T16:12:03.841Z
+date: 2026-12-30T18:27:44.676Z
 tags: 
 editor: markdown
 dateCreated: 2026-01-27T17:05:54.661Z
@@ -82,7 +82,7 @@ Susan Collins has proven unwilling to stand up to Trump in a state that has repe
 
 - Collins voted to [advance](https://www.rollingstone.com/politics/politics-features/susan-collins-trump-tax-bill-wall-street-private-equity-1235420525/) the One Big Beautiful Bill after billionaire Steve Schwarzman, who would’ve benefited greatly from the bill, [injected](https://www.rollingstone.com/politics/politics-features/susan-collins-trump-tax-bill-wall-street-private-equity-1235420525/) $2 million into a super PAC supporting her campaign. 
 
-- The One Big Beautiful bill was expected to kick upwards of [60,000 Mainers](https://www.mainepublic.org/maine/2025-07-03/trumps-budget-bill-will-add-significant-stress-to-maine-hospitals-officials-say) off their health insurance plan and place [four](https://mainemorningstar.com/2025/07/18/medicaid-cuts-could-cost-maine-hospitals-66-million-a-year-report-finds/) rural hospitals at rick of closure. 
+- The One Big Beautiful bill was expected to kick upwards of [60,000 Mainers](https://www.mainepublic.org/maine/2025-07-03/trumps-budget-bill-will-add-significant-stress-to-maine-hospitals-officials-say) off their health insurance plan and place [four](https://mainemorningstar.com/2025/07/18/medicaid-cuts-could-cost-maine-hospitals-66-million-a-year-report-finds/) rural hospitals at risk of closure. 
 
 - Since the passage of the One Big Beautiful Bill, over 13,000 Mainers have [lost](https://www.wabi.tv/2026/08/05/fewer-mainers-are-receiving-snap-benefits-new-data-shows/) their SNAP benefits. 
 
